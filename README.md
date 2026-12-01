@@ -37,6 +37,7 @@ A curated list of awesome Flutter packages and resources categorized by function
 - [flutter_animate](https://pub.dev/packages/flutter_animate) - A powerful animation package that makes it easy to add beautiful animations to your Flutter app.
 - [lottie](https://pub.dev/packages/lottie) - Render After Effects animations natively in Flutter.
 - [rive](https://pub.dev/packages/rive) - Runtime animation library for apps and games.
+- [exodeui](https://github.com/exodeUI/exodeui) - Flutter runtime for the ExodeUI physics-driven animation engine, 220+ interactive mascots, and state-driven animated icons.
 - [animated_text_kit](https://pub.dev/packages/animated_text_kit) - A collection of cool text animations for Flutter.
 - [flutter_staggered_animations](https://pub.dev/packages/flutter_staggered_animations) - Easily add staggered animations to your ListView, GridView, or Column/Row children.
 
